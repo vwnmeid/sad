@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный Кабинет | IT-Конференция</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <div id="login-container" class="container active">
+        <div class="login-box">
+            <h1><i class="fas fa-satellite-dish"></i> Вход в аккаунт
+            <form id="login-form">
+                <div class="input-group">
+                    <label for="username"><i class="fas fa-user"></i> Логин:</label>
+                    <input type="text" id="username" name="username" required>
+                </div>
+                <div class="input-group">
+                    <label for="password"><i class="fas fa-key"></i> Пароль:</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+                <div id="error-message" class="error-message"></div>
+                <button type="submit" id="login-button">Авторизоваться</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="dashboard-container" class="container hidden">
+        <header class="dashboard-header">
+            <div class="header-content">
+                <h2><i class="fas fa-chalkboard-teacher"></i> IT-Конференция 2024</h2>
+                <div class="user-info">
+                    <span id="welcome-message"></span>
+                    <button id="logout-button"><i class="fas fa-power-off"></i> Выйти</button>
+                </div>
+            </div>
+        </header>
+
+        <div class="dashboard-main">
+            <aside class="sidebar">
+                <h3><i class="fas fa-list-alt"></i> Разделы</h3>
+                <ul>
+                    <li class="active-link"><i class="fas fa-calendar-alt"></i> Мое расписание</li>
+                    <li><i class="fas fa-comments"></i> Сессии Q&A</li>
+                    <li><i class="fas fa-ticket-alt"></i> Мой билет</li>
+                    <li><i class="fas fa-user-cog"></i> Профиль</li>
+                </ul>
+            </aside>
+            
+            <main class="content">
+                <h1>Обзор Конференции</h1>
+                
+                <section class="stat-cards">
+                    <div class="card stat-card">
+                        <i class="fas fa-map-marker-alt icon-large accent-icon"></i>
+                        <p class="stat-value">A2</p>
+                        <p class="stat-label">Место проведения</p>
+                    </div>
+                    <div class="card stat-card">
+                        <i class="fas fa-users icon-large pink-icon"></i>
+                        <p class="stat-value">12:30</p>
+                        <p class="stat-label">Ближайший доклад</p>
+                    </div>
+                    <div class="card stat-card">
+                        <i class="fas fa-microphone icon-large yellow-icon"></i>
+                        <p class="stat-value">3</p>
+                        <p class="stat-label">Забронировано сессий</p>
+                    </div>
+                </section>
+                
+                <section class="recent-activity">
+                    <h2>Актуальные новости</h2>
+                    <ul class="activity-list card">
+                        <li class="activity-item">
+                            <i class="fas fa-bell activity-icon accent-icon"></i>
+                            <p>Регистрация на мастер-класс по Python закрыта.</p>
+                            <span class="activity-time">Только что</span>
+                        </li>
+                        <li class="activity-item">
+                            <i class="fas fa-exclamation-triangle activity-icon red-icon"></i>
+                            <p>Внимание! Лекция "Big Data" перенесена в зал C1.</p>
+                            <span class="activity-time">10 минут назад</span>
+                        </li>
+                        <li class="activity-item">
+                            <i class="fas fa-check-circle activity-icon green-icon"></i>
+                            <p>Добавлены материалы для скачивания из секции "AI".</p>
+                            <span class="activity-time">1 час назад</span>
+                        </li>
+                    </ul>
+                </section>
+                
+            </main>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

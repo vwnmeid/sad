@@ -1,0 +1,21 @@
+
+[
+  {
+    "username": "alua",
+    "password": "12345",
+    "name": "Алуа Азнакова",
+    "email": "aluaabylayacc@gmail.com"
+  },
+  {
+    "username": "ivan",
+    "password": "qwerty",
+    "name": "Иван Иванов",
+    "email": "ivan@example.com"
+  },
+  {
+    "username": "diana",
+    "password": "67890",
+    "name": "Диана Садыкова",
+    "email": "diana@example.com"
+  }
+]
